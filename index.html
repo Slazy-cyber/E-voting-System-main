@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Voting System</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>E-Voting System</h1>
+    <p class="subtitle">Cast your vote in a simple and secure way</p>
+
+    <div class="voter-box">
+      <input type="text" id="voterId" placeholder="Enter your voter ID" />
+    </div>
+
+    <div id="candidateList" class="candidates"></div>
+
+    <div id="message" class="message"></div>
+
+    <div class="results">
+      <h2>Live Results</h2>
+      <div id="resultsList"></div>
+    </div>
+
+    <button id="resetBtn" class="reset-btn">Reset Voting</button>
+  </div>
+
+  <script src="./data.js"></script>
+  <script src="./storage.js"></script>
+  <script src="./ui.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
